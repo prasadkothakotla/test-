@@ -54,9 +54,4 @@ def update(id):
             return redirect('/')
         except:
            return 'there was a problemon updating TRY AGAIN!'
-    else:
-        return render_template('update.html',task=task)
-
-
-if __name__ =="__main__":
-    app.run(debug=True)
+ 
